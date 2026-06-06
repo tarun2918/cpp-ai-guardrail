@@ -1,0 +1,6 @@
+# Ignore Windows executables
+*.exe
+
+# Ignore temporary payload and response files
+temp_*.json
+curl_error.log
